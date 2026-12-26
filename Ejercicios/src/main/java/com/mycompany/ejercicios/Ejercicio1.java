@@ -20,8 +20,7 @@ de varias carpetas en tu computadora y muestre en consola, de forma ordenada:
 public class Ejercicio1 {
 
     public static Path crearPath(String cadena){
-        Path ruta = Paths.get(cadena);
-        return ruta;
+        return Paths.get(cadena);
     }
     
     public static void mostrarInformacion(Path ruta){
