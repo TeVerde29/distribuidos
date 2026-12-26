@@ -9,15 +9,15 @@ Ejercicio 1: Ficha de una ubicación
 Escribe un programa que tome la ubicación completa de un archivo que esté dentro
 de varias carpetas en tu computadora y muestre en consola, de forma ordenada:
 
- - La dirección tal cual fue guardada.
- - Solo el nombre del archivo final.
- - La carpeta que lo contiene directamente.
- - La unidad o raíz principal.
- - Cuántas partes o niveles componen esa dirección.
- - Un tramo intermedio que excluya la primera y la última parte.
+1. La dirección tal cual fue guardada.
+2. Solo el nombre del archivo final.
+3. La carpeta que lo contiene directamente.
+4. La unidad o raíz principal.
+5. Cuántas partes o niveles componen esa dirección.
+6. Un tramo intermedio que excluya la primera y la última parte.
 */
 
-public class Ejercicios {
+public class Ejercicio1 {
 
     public static Path crearPath(String cadena){
         Path ruta = Paths.get(cadena);
